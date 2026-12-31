@@ -12,7 +12,7 @@ We will train the neural network on [LibriSpeech](https://www.openslr.org/12), a
 
 The system is built on top of [PyTorch](https://pytorch.org/tutorials/) and [librosa](https://librosa.org/doc/latest/index.html) - we have already learned both in the course.
 
-If you prefer [JAX](https://jax.readthedocs.io) and [Flax](https://flax.readthedocs.io) over PyTorch, you can use this library instead: https://github.com/wq2012/FlaxSpeaker
+If you are looking for a production- and research-ready library (with [JAX](https://jax.readthedocs.io)/[Flax](https://flax.readthedocs.io) training, zero-JAX ONNX/TFLite deployment, and 61 pretrained Hugging Face checkpoints), check out **[FlaxSpeaker](https://github.com/wq2012/FlaxSpeaker)** ([arXiv:2612.45261](https://arxiv.org/abs/2612.45261)).
 
 ## Disclaimers
 
@@ -145,6 +145,16 @@ Good news is that at least we have a system working end-to-end. It hooks up with
 In this project, you will need to come up with ideas to improve the system, to make the EER much smaller.
 
 Are you ready for this challenge?
+
+## Going Further: Production & Research Open-Source Ecosystem
+
+Once you finish building your minimal PyTorch system here, you can explore these follow-up open-source libraries, pretrained checkpoints, and demos:
+
+* **Modern Speaker Recognition & Deployment**: [**FlaxSpeaker**](https://github.com/wq2012/FlaxSpeaker) ([paper](https://arxiv.org/abs/2612.45261) | [61 HF checkpoints](https://huggingface.co/collections/wq2012/flaxspeaker)) — 7 backbones (`SimAM-ERes2Conformer`, `Conformer`, `ECAPA-TDNN`, `SE-ResNet`, `Mamba`, `Transformer`, `LSTM`), 10 losses (GE2E, ArcFace, CosFace, Dr-Vectors), and zero-JAX dynamic ONNX/TFLite export.
+* **End-to-End Speaker Diarization & ASR**: [**diarizers**](https://github.com/diarizers-community/diarizers) ([Audio Demo](https://huggingface.co/spaces/diarizers-community/diarizers)) — Apache-2.0 multilingual ASR + forced alignment + diarization + DiarizationLM-Gemma-4 post-processing.
+* **Clustering & Evaluation**: [**SpectralCluster**](https://github.com/wq2012/SpectralCluster), [**LinksCluster**](https://github.com/wq2012/LinksCluster), [**SimpleDER**](https://github.com/wq2012/SimpleDER), and [**mdeval**](https://github.com/wq2012/mdeval).
+* **Speaker-Conditioned Speech Frontends**: [**personal_vad**](https://github.com/wq2012/personal_vad) ([Demo](https://huggingface.co/spaces/wq2012/personal_vad)) and [**wav2x**](https://github.com/wq2012/wav2x).
+* **Curated Literature**: [**awesome-diarization**](https://github.com/wq2012/awesome-diarization) and [**awesome-personal-vad**](https://github.com/wq2012/awesome-personal-vad).
 
 ## Pretrained models
 
