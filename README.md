@@ -146,16 +146,6 @@ In this project, you will need to come up with ideas to improve the system, to m
 
 Are you ready for this challenge?
 
-## Going Further: Production & Research Open-Source Ecosystem
-
-Once you finish building your minimal PyTorch system here, you can explore these follow-up open-source libraries, pretrained checkpoints, and demos:
-
-* **Modern Speaker Recognition & Deployment**: [**FlaxSpeaker**](https://github.com/wq2012/FlaxSpeaker) ([paper](https://arxiv.org/abs/2612.45261) | [61 HF checkpoints](https://huggingface.co/collections/wq2012/flaxspeaker)) — 7 backbones (`SimAM-ERes2Conformer`, `Conformer`, `ECAPA-TDNN`, `SE-ResNet`, `Mamba`, `Transformer`, `LSTM`), 10 losses (GE2E, ArcFace, CosFace, Dr-Vectors), and zero-JAX dynamic ONNX/TFLite export.
-* **End-to-End Speaker Diarization & ASR**: [**diarizers**](https://github.com/diarizers-community/diarizers) ([Audio Demo](https://huggingface.co/spaces/diarizers-community/diarizers)) — Apache-2.0 multilingual ASR + forced alignment + diarization + DiarizationLM-Gemma-4 post-processing.
-* **Clustering & Evaluation**: [**SpectralCluster**](https://github.com/wq2012/SpectralCluster), [**LinksCluster**](https://github.com/wq2012/LinksCluster), [**SimpleDER**](https://github.com/wq2012/SimpleDER), and [**mdeval**](https://github.com/wq2012/mdeval).
-* **Speaker-Conditioned Speech Frontends**: [**personal_vad**](https://github.com/wq2012/personal_vad) ([Demo](https://huggingface.co/spaces/wq2012/personal_vad)) and [**wav2x**](https://github.com/wq2012/wav2x).
-* **Curated Literature**: [**awesome-diarization**](https://github.com/wq2012/awesome-diarization) and [**awesome-personal-vad**](https://github.com/wq2012/awesome-personal-vad).
-
 ## Pretrained models
 
 I have pretrained a few models for you to play with. These models are localed under `saved_model/pretrained`.
@@ -202,3 +192,13 @@ I have pretrained a few models for you to play with. These models are localed un
 Please use the **Q&A** board on [Udemy](https://www.udemy.com/course/speaker-recognition/?referralCode=1914766AF241CE15D19A) or other course platforms / WeChat groups to ask me questions.
 
 I will NOT directly respond to emails or GitHub issues.
+
+## Going Further: Production & Research Open-Source Ecosystem
+
+Once you finish building your minimal PyTorch system here, you can explore these follow-up open-source libraries, pretrained checkpoints, and demos:
+
+* **Modern Speaker Recognition & Deployment**: [**FlaxSpeaker**](https://github.com/wq2012/FlaxSpeaker) ([paper](https://arxiv.org/abs/2612.45261) | [61 HF checkpoints](https://huggingface.co/collections/wq2012/flaxspeaker)) — 7 backbones (`SimAM-ERes2Conformer`, `Conformer`, `ECAPA-TDNN`, `SE-ResNet`, `Mamba`, `Transformer`, `LSTM`), 10 losses (GE2E, ArcFace, CosFace, Dr-Vectors), and zero-JAX dynamic ONNX/TFLite export.
+* **End-to-End Speaker Diarization & ASR**: [**diarizers**](https://github.com/diarizers-community/diarizers) ([Audio Demo](https://huggingface.co/spaces/diarizers-community/diarizers)) — Apache-2.0 multilingual ASR + forced alignment + diarization + DiarizationLM-Gemma-4 post-processing.
+* **Clustering & Evaluation**: [**SpectralCluster**](https://github.com/wq2012/SpectralCluster), [**LinksCluster**](https://github.com/wq2012/LinksCluster), [**SimpleDER**](https://github.com/wq2012/SimpleDER), and [**mdeval**](https://github.com/wq2012/mdeval).
+* **Speaker-Conditioned Speech Frontends**: [**personal_vad**](https://github.com/wq2012/personal_vad) ([Demo](https://huggingface.co/spaces/wq2012/personal_vad)) and [**wav2x**](https://github.com/wq2012/wav2x).
+* **Curated Literature**: [**awesome-diarization**](https://github.com/wq2012/awesome-diarization) and [**awesome-personal-vad**](https://github.com/wq2012/awesome-personal-vad).
