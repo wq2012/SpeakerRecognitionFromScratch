@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: If you use this educational speaker recognition repository in your coursework or research, please
+  cite it as below.
+title: Speaker Recognition From Scratch
+license: Apache-2.0
+repository-code: https://github.com/wq2012/SpeakerRecognitionFromScratch
+authors:
+- &id001
+  family-names: Wang
+  given-names: Quan
+  email: quanw@google.com
+  orcid: https://orcid.org/0000-0001-5483-0243
+keywords:
+- speaker recognition
+- PyTorch
+- LSTM
+- Transformer
+- tutorial
+references:
+- type: conference-paper
+  title: Generalized End-to-End Loss for Speaker Verification
+  authors:
+  - family-names: Wan
+    given-names: Li
+  - *id001
+  - family-names: Papir
+    given-names: Alan
+  - family-names: Lopez Moreno
+    given-names: Ignacio
+  collection-title: 2018 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  publisher:
+    name: IEEE
+  start: 4879
+  end: 4883
+  year: 2018
+  url: https://arxiv.org/abs/1710.10467
+  identifiers:
+  - type: other
+    value: arXiv:1710.10467
+    description: arXiv e-print
+- type: article
+  title: 'FlaxSpeaker: An Open-Source Speaker Verification Framework in JAX and Flax'
+  authors:
+  - *id001
+  journal: arXiv preprint arXiv:2612.45261
+  year: 2026
+  month: 12
+  url: https://arxiv.org/abs/2612.45261
+  identifiers:
+  - type: other
+    value: arXiv:2612.45261
+    description: arXiv e-print
